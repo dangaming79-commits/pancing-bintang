@@ -4,7 +4,7 @@
 
 **A cozy 3D arcade game for the browser.** A golden fishing hook swings from a rod under the night sky while smiling stars drift past. Drop the hook at the right moment to catch them. Hit a star dead center for a PERFECT +3. Watch out for the grumpy storm clouds.
 
-**▶ Play:** https://idolmeta00-dotcom.github.io/pancing-bintang/
+**▶ Play:** https://dangaming79-commits.github.io/pancing-bintang/
 
 Entry for the **Meshy Z-Axis Awards 2026**, Gaming track.
 
